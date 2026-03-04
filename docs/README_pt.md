@@ -14,7 +14,7 @@ Um tradutor de digitação para desktop que traduz instantaneamente qualquer cam
 
 ---
 
-<img src="../assets/screenshot-home.png" alt="InputTranslator - Início" width="700">
+<img src="https://download.inputtranslator.com/showcase_1.gif" alt="InputTranslator Demo" width="700">
 
 </div>
 

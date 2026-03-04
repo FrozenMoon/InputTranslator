@@ -15,7 +15,7 @@ A desktop typing translator that instantly translates any input field — no cop
 
 ---
 
-<img src="assets/screenshot-home.png" alt="InputTranslator - Home" width="700">
+<img src="https://download.inputtranslator.com/showcase_1.gif" alt="InputTranslator Demo - Type and translate instantly with a hotkey" width="700">
 
 </div>
 

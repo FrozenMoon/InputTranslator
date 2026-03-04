@@ -14,7 +14,7 @@ Herhangi bir giriş alanını anında çeviren masaüstü yazma çevirmeni — k
 
 ---
 
-<img src="../assets/screenshot-home.png" alt="InputTranslator - Ana Sayfa" width="700">
+<img src="https://download.inputtranslator.com/showcase_1.gif" alt="InputTranslator Demo" width="700">
 
 </div>
 

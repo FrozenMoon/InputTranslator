@@ -14,7 +14,7 @@ Penerjemah pengetikan desktop yang langsung menerjemahkan bidang input apa pun â
 
 ---
 
-<img src="../assets/screenshot-home.png" alt="InputTranslator - Beranda" width="700">
+<img src="https://download.inputtranslator.com/showcase_1.gif" alt="InputTranslator Demo" width="700">
 
 </div>
 

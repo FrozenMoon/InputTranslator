@@ -14,7 +14,7 @@ Un traducteur de frappe de bureau qui traduit instantanément tout champ de sais
 
 ---
 
-<img src="../assets/screenshot-home.png" alt="InputTranslator - Accueil" width="700">
+<img src="https://download.inputtranslator.com/showcase_1.gif" alt="InputTranslator Demo" width="700">
 
 </div>
 

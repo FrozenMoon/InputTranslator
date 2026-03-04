@@ -14,7 +14,7 @@ Ein Desktop-Tipp-Übersetzer, der jedes Eingabefeld sofort übersetzt — kein K
 
 ---
 
-<img src="../assets/screenshot-home.png" alt="InputTranslator - Startseite" width="700">
+<img src="https://download.inputtranslator.com/showcase_1.gif" alt="InputTranslator Demo" width="700">
 
 </div>
 

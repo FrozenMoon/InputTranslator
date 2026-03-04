@@ -1,0 +1,76 @@
+name: Bug Report
+description: Report a bug or unexpected behavior
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! Please fill out the information below.
+  - type: input
+    id: version
+    attributes:
+      label: InputTranslator Version
+      description: You can find the version in Settings → About
+      placeholder: "e.g., 1.1.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (if applicable)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: application
+    attributes:
+      label: Application where the issue occurred
+      description: Which application were you using when the bug happened?
+      placeholder: "e.g., Chrome, WhatsApp Desktop, Discord"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly. What did you expect to happen vs. what actually happened?
+      placeholder: |
+        1. I opened WhatsApp Desktop
+        2. Typed a message in Chinese
+        3. Pressed Alt+X to translate
+        4. Nothing happened / wrong translation / error message
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we reproduce this bug?
+      placeholder: |
+        1. Open [application]
+        2. Type [text]
+        3. Press [hotkey]
+        4. See [error]
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: If applicable, add screenshots to help explain the issue.
+    validations:
+      required: false
+  - type: dropdown
+    id: plan
+    attributes:
+      label: Your plan
+      options:
+        - Free
+        - Pro
+    validations:
+      required: false
